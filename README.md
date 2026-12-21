@@ -16,6 +16,8 @@ Follow the steps in `ps11.ipynb`. Modify **only** the `spread_fire` function in 
 - Every cell must be updated, including the edges of the grid.
 - Do not let neighbors "wrap around" the grid (index `-1` is the last row/column in Python).
 
+The last cell of `ps11.ipynb` is a self-check: run it after updating `spread_fire`, and fix your function until all four cases pass. The autograder uses the same rules.
+
 ## How to submit
 
 1. Accept the Classroom assignment (creates your private GitHub repo).
